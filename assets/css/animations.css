@@ -1,0 +1,320 @@
+/* ==========================================================================
+   Cybersecurity-Themed Animation System & Scroll Reveal Architecture
+   Colors: Obsidian #080B0A, Fluorescent Green #39FF14, Cyber Mint #00FF9C
+   ========================================================================== */
+
+/* Keyframe Animations */
+@keyframes pulseStatus {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+    box-shadow: 0 0 8px #39FF14;
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.85);
+    box-shadow: 0 0 2px #39FF14;
+  }
+}
+
+@keyframes dashFlow {
+  to {
+    stroke-dashoffset: -28;
+  }
+}
+
+@keyframes blinkCursor {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0;
+  }
+}
+
+@keyframes lineExpand {
+  0% {
+    width: 0;
+    opacity: 0;
+  }
+  100% {
+    width: 44px;
+    opacity: 1;
+  }
+}
+
+@keyframes cyberNodePulse {
+  0%, 100% {
+    box-shadow: 0 0 6px #39FF14, 0 0 12px rgba(57, 255, 20, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 10px #00FF9C, 0 0 20px rgba(0, 255, 156, 0.6);
+  }
+}
+
+/* Status Dot & Telemetry SVG */
+.status-dot {
+  animation: pulseStatus 2.2s ease-in-out infinite;
+}
+
+.pipeline-flow-line {
+  stroke-dasharray: 6 8;
+  animation: dashFlow 1.5s linear infinite;
+}
+
+.is-paused .pipeline-flow-line,
+.is-paused .status-dot {
+  animation-play-state: paused;
+}
+
+/* ==========================================================================
+   Hero Section Interactive & Typing Elements
+   ========================================================================== */
+.hero-role {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.8rem;
+  letter-spacing: -0.01em;
+}
+
+.typewriter-text {
+  color: var(--accent-primary);
+  text-shadow: 0 0 10px rgba(57, 255, 20, 0.35);
+}
+
+.typewriter-cursor {
+  display: inline-block;
+  color: #39FF14;
+  text-shadow: 0 0 8px #39FF14, 0 0 16px #39FF14;
+  animation: blinkCursor 0.85s infinite;
+  font-weight: 700;
+  margin-left: 2px;
+  user-select: none;
+}
+
+/* Hero Section Subtle Radar Grid Accent */
+.hero-section::before {
+  content: "";
+  position: absolute;
+  top: 15%;
+  left: 5%;
+  width: 480px;
+  height: 480px;
+  background: radial-gradient(circle, rgba(57, 255, 20, 0.05) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: -1;
+  filter: blur(40px);
+}
+
+/* ==========================================================================
+   Interactive Hover Animations
+   ========================================================================== */
+
+/* 1. Project Cards: Neon green border glow on hover */
+.project-card,
+.flagship-project {
+  position: relative;
+  transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1),
+              border-color 0.3s ease,
+              box-shadow 0.3s ease,
+              background-color 0.3s ease;
+}
+
+.project-card:hover,
+.flagship-project:hover {
+  border-color: #39FF14;
+  box-shadow: 0 12px 36px -8px rgba(0, 0, 0, 0.85),
+              0 0 18px rgba(57, 255, 20, 0.35),
+              0 0 32px rgba(57, 255, 20, 0.15);
+  transform: translateY(-6px);
+}
+
+/* 2. Skill Cards: Subtle glowing effects on hover */
+.skill-card {
+  transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1),
+              border-color 0.3s ease,
+              box-shadow 0.3s ease,
+              background-color 0.3s ease;
+}
+
+.skill-card:hover {
+  border-color: rgba(57, 255, 20, 0.52);
+  box-shadow: 0 10px 28px -6px rgba(0, 0, 0, 0.8),
+              0 0 18px rgba(57, 255, 20, 0.25);
+  transform: translateY(-4px);
+}
+
+.skill-card:hover .skill-icon-box {
+  background: rgba(57, 255, 20, 0.2);
+  border-color: #39FF14;
+  color: #39FF14;
+  box-shadow: 0 0 14px rgba(57, 255, 20, 0.45);
+}
+
+.skill-tag {
+  transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+
+.skill-tag:hover {
+  border-color: rgba(57, 255, 20, 0.45);
+  background: rgba(57, 255, 20, 0.1);
+  color: #ffffff;
+}
+
+/* 3. Cert & Lab Cards */
+.cert-card,
+.lab-card {
+  transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1),
+              border-color 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+.cert-card:hover,
+.lab-card:hover {
+  border-color: rgba(57, 255, 20, 0.45);
+  box-shadow: 0 10px 26px -6px rgba(0, 0, 0, 0.8),
+              0 0 16px rgba(57, 255, 20, 0.2);
+  transform: translateY(-4px);
+}
+
+/* 4. Project Images: Subtle Zoom Effect */
+.project-preview-thumb,
+.gallery-stage {
+  overflow: hidden;
+  position: relative;
+  border-radius: var(--radius-md);
+}
+
+.project-preview-thumb img,
+.gallery-stage img {
+  width: 100%;
+  height: 100%;
+  transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1), filter 0.45s ease;
+}
+
+.project-card:hover .project-preview-thumb img,
+.project-preview-thumb:hover img,
+.gallery-stage:hover img {
+  transform: scale(1.05);
+  filter: contrast(1.06) brightness(1.06);
+}
+
+/* 5. Section Headings: Subtle Reveal Animation */
+.section-header {
+  position: relative;
+}
+
+.section-eyebrow::before {
+  content: ">_ ";
+  color: var(--accent-secondary);
+  font-weight: 700;
+  text-shadow: 0 0 6px var(--accent-secondary);
+}
+
+.js-ready .section-header[data-reveal].is-revealed .section-title::after {
+  content: "";
+  display: block;
+  height: 3px;
+  background: linear-gradient(90deg, #39FF14, #00FF9C);
+  box-shadow: 0 0 8px #39FF14;
+  border-radius: 2px;
+  margin-top: 0.6rem;
+  animation: lineExpand 0.65s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+
+/* 6. Console Pipeline Interactive Stages */
+.pipeline-stage-pill {
+  transition: all 0.22s ease;
+}
+
+.pipeline-stage-pill:hover {
+  border-color: rgba(57, 255, 20, 0.45);
+  box-shadow: 0 0 10px rgba(57, 255, 20, 0.2);
+}
+
+/* ==========================================================================
+   Scroll-Based Animations (Intersection Observer Progressive Enhancement)
+   ========================================================================== */
+.js-ready [data-reveal] {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s cubic-bezier(0.2, 0.8, 0.2, 1),
+              transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+  will-change: opacity, transform;
+}
+
+.js-ready [data-reveal].is-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Staggered Delay Tokens for Grid Children */
+.js-ready [data-reveal][style*="--stagger-delay"] {
+  transition-delay: var(--stagger-delay);
+}
+
+/* Back to Top Smooth Transition */
+.back-to-top {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: #101713;
+  border: 1px solid rgba(57, 255, 20, 0.4);
+  color: #39FF14;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6), 0 0 12px rgba(57, 255, 20, 0.25);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  z-index: 900;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(16px);
+  transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.back-to-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.back-to-top:hover {
+  background: rgba(57, 255, 20, 0.15);
+  border-color: #39FF14;
+  box-shadow: 0 0 18px rgba(57, 255, 20, 0.5);
+  transform: translateY(-3px);
+}
+
+/* ==========================================================================
+   Accessibility & Prefers Reduced Motion
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .status-dot,
+  .pipeline-flow-line,
+  .cyber-scanline,
+  .typewriter-cursor {
+    animation: none;
+  }
+  .js-ready [data-reveal] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .project-card:hover,
+  .skill-card:hover,
+  .cert-card:hover,
+  .lab-card:hover,
+  .btn:hover,
+  .icon-btn:hover,
+  .project-preview-thumb img,
+  .gallery-stage img {
+    transform: none;
+    filter: none;
+  }
+}

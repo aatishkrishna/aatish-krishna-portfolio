@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aatish Krishna V. | Cybersecurity Analyst &amp; SOC Analyst L1 Portfolio</title>
+  <meta name="description" content="Cybersecurity portfolio of Aatish Krishna V. — B.Sc. Cyber Forensics graduate focused on SOC Analyst L1 monitoring, SIEM log analysis (Splunk), threat detection, and incident response.">
+  <meta name="author" content="Aatish Krishna V.">
+  <meta name="theme-color" content="#080B0A">
+
+  <!-- Open Graph / Social Media Metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aatish Krishna V. | Cybersecurity Analyst &amp; SOC Analyst L1">
+  <meta property="og:description" content="Turning Security Logs Into Actionable Intelligence. Explore SOC Log Analyzer, Email Header Analyzer, Splunk labs, and Cyber Forensics credentials.">
+  <meta property="og:image" content="./assets/images/og-preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Aatish Krishna V. | Cybersecurity &amp; SOC L1 Portfolio">
+  <meta name="twitter:description" content="Cybersecurity portfolio showcasing SOC Log Analyzer, SIEM log monitoring, MITRE ATT&amp;CK detection, and forensic skills.">
+
+  <!-- Custom SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="./assets/images/favicon.svg">
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/animations.css">
+
+  <!-- Modular Data & Scripts -->
+  <script defer src="./assets/js/portfolio-data.js"></script>
+  <script defer src="./assets/js/cyber-canvas.js"></script>
+  <script defer src="./assets/js/telemetry-visual.js"></script>
+  <script defer src="./assets/js/components.js"></script>
+  <script defer src="./assets/js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="scroll-progress-container" aria-hidden="true">
+    <div class="scroll-progress" id="scrollProgress"></div>
+  </div>
+  <canvas id="cyberCanvas" class="cyber-canvas" aria-hidden="true"></canvas>
+  <div class="cyber-backdrop" aria-hidden="true"></div>
+  <div class="cyber-scanline" aria-hidden="true"></div>
+
+  <!-- Navigation Bar -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-link" aria-label="Aatish Krishna V. Home">
+        <span class="brand-mark">AK</span>
+        <span class="brand-text-group">
+          <span class="brand-name">Aatish Krishna V.</span>
+          <span class="brand-role">SOC Analyst L1 • Cyber Forensics</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navMenu">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#labs">Labs</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-secondary btn-sm btn-resume-nav" href="./assets/resume/Aatish_Krishna_V_SOC_Analyst_Resume.pdf" data-resume-link download="Aatish_Krishna_V_SOC_Analyst_Resume.pdf">
+          Resume PDF
+        </a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero-section" id="top">
+      <div class="container hero-grid">
+        <div>
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="heroStatusText">Open to SOC Analyst L1 &amp; Entry-Level Cybersecurity Roles</span>
+          </div>
+
+          <h1 class="hero-name" id="heroName">AATISH KRISHNA V.</h1>
+          <p class="hero-role" id="heroRole">Cybersecurity Analyst | SOC Analyst L1</p>
+          <p class="hero-tagline" id="heroTagline">&ldquo;Turning Security Logs Into Actionable Intelligence.&rdquo;</p>
+
+          <p class="hero-summary" id="heroSummary">
+            I am a Cyber Forensics graduate with a strong interest in Security Operations, Threat Detection, Security Monitoring, Log Analysis, and Incident Response. I am continuously improving my practical cybersecurity skills through hands-on labs, technical projects, and industry-oriented training.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore My Projects</span>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+
+            <a href="./assets/resume/Aatish_Krishna_V_SOC_Analyst_Resume.pdf" class="btn btn-secondary" data-resume-link download="Aatish_Krishna_V_SOC_Analyst_Resume.pdf">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download My Resume</span>
+            </a>
+
+            <div class="hero-socials">
+              <a class="icon-btn" href="https://github.com/aatishkrishna" target="_blank" rel="noopener noreferrer" data-github-link aria-label="GitHub Profile">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                </svg>
+              </a>
+              <a class="icon-btn" href="https://www.linkedin.com/in/aatish-krishna-965b53323" target="_blank" rel="noopener noreferrer" data-linkedin-link aria-label="LinkedIn Profile">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect x="2" y="9" width="4" height="12"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-meta-strip">
+            <div>
+              <span class="meta-item-label">Degree</span>
+              <span class="meta-item-value">B.Sc. Cyber Forensics (2026)</span>
+            </div>
+            <div>
+              <span class="meta-item-label">Training</span>
+              <span class="meta-item-value">Offenso Hackers Academy</span>
+            </div>
+            <div>
+              <span class="meta-item-label">Focus Area</span>
+              <span class="meta-item-value">SOC Monitoring &amp; Splunk</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Animated SOC Log Correlation Visual -->
+        <aside class="soc-console-card" id="socConsoleCard" aria-label="SOC Telemetry Pipeline Visualization">
+          <div class="console-topbar">
+            <div class="window-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="console-title">soc-telemetry://pipeline-monitor</span>
+            <button type="button" class="console-pause-btn" id="telemetryPauseBtn" aria-pressed="false">Pause</button>
+          </div>
+          <div class="console-body">
+            <div class="pipeline-svg-wrap">
+              <svg class="pipeline-svg" viewBox="0 0 460 112" role="img" aria-label="Log ingestion to SOC triage signal flow">
+                <rect x="8" y="20" width="96" height="58" rx="8" fill="#101713" stroke="rgba(57, 255, 20, 0.28)" stroke-width="1.4"/>
+                <text x="56" y="45" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#39FF14">LOGS</text>
+                <text x="56" y="62" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5" fill="#94a3b8">Apache / SSH</text>
+
+                <line x1="104" y1="49" x2="132" y2="49" stroke="#39FF14" stroke-width="2" class="pipeline-flow-line"/>
+
+                <rect x="132" y="20" width="96" height="58" rx="8" fill="#101713" stroke="rgba(57, 255, 20, 0.28)" stroke-width="1.4"/>
+                <text x="180" y="45" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#39FF14">PARSER</text>
+                <text x="180" y="62" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5" fill="#94a3b8">Normalize &amp; Hash</text>
+
+                <line x1="228" y1="49" x2="256" y2="49" stroke="#39FF14" stroke-width="2" class="pipeline-flow-line"/>
+
+                <rect x="256" y="20" width="96" height="58" rx="8" fill="#101713" stroke="rgba(0, 255, 156, 0.45)" stroke-width="1.4"/>
+                <text x="304" y="45" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#00FF9C">DETECT</text>
+                <text x="304" y="62" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5" fill="#94a3b8">MITRE ATT&amp;CK</text>
+
+                <line x1="352" y1="49" x2="378" y2="49" stroke="#00FF9C" stroke-width="2" class="pipeline-flow-line"/>
+
+                <rect x="378" y="20" width="74" height="58" rx="8" fill="#101713" stroke="rgba(57, 255, 20, 0.28)" stroke-width="1.4"/>
+                <text x="415" y="45" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#f8fafc">TRIAGE</text>
+                <text x="415" y="62" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5" fill="#94a3b8">L1 Case</text>
+
+                <text x="230" y="100" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#64748b">Click any stage below to inspect sample SOC detection telemetry</text>
+              </svg>
+
+              <div class="pipeline-stage-list">
+                <button type="button" class="pipeline-stage-pill is-active" data-pipeline-stage="0">
+                  <strong>01. Ingest</strong>
+                  <span>Multi-Source</span>
+                </button>
+                <button type="button" class="pipeline-stage-pill" data-pipeline-stage="1">
+                  <strong>02. Rule Hit</strong>
+                  <span>Signature</span>
+                </button>
+                <button type="button" class="pipeline-stage-pill" data-pipeline-stage="2">
+                  <strong>03. Burst</strong>
+                  <span>Sliding Window</span>
+                </button>
+                <button type="button" class="pipeline-stage-pill" data-pipeline-stage="3">
+                  <strong>04. Report</strong>
+                  <span>L1 Escalation</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="telemetry-stream">
+              <div class="telemetry-stream-header">
+                <span>Normalized Detection Stream</span>
+                <span>MITRE Mapping</span>
+              </div>
+              <div class="telemetry-rows" id="telemetryRows"></div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow">01 // Analyst Profile</span>
+          <h2 class="section-title">About Me</h2>
+          <p class="section-subtitle">Cyber Forensics academic foundation paired with practical Security Operations engineering.</p>
+        </div>
+
+        <div class="about-grid">
+          <article class="glass-card about-card" data-reveal>
+            <div class="card-label">Background &amp; Mindset</div>
+            <div id="aboutNarrative"></div>
+            <div class="about-pillars" id="aboutPillars"></div>
+          </article>
+
+          <div class="info-stack">
+            <article class="glass-card info-stack-card" data-reveal>
+              <div class="card-label">Education &amp; Academy Training</div>
+              <div id="educationList"></div>
+            </article>
+
+            <article class="glass-card info-stack-card" data-reveal>
+              <div class="card-label">Career Objective</div>
+              <p id="careerObjectiveText" style="margin:0;color:var(--text-secondary);"></p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow">02 // Technical Capabilities</span>
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-subtitle">Verified skills built across academic Cyber Forensics, SOC monitoring labs, SIEM practice, and security tooling.</p>
+        </div>
+
+        <div class="skills-filter-bar" role="tablist" aria-label="Filter skills by domain">
+          <button type="button" class="filter-tab is-active" data-skill-filter="all">All Capabilities</button>
+          <button type="button" class="filter-tab" data-skill-filter="soc">SOC &amp; SIEM</button>
+          <button type="button" class="filter-tab" data-skill-filter="tools">Networking &amp; Security Tools</button>
+          <button type="button" class="filter-tab" data-skill-filter="dev">OS &amp; Programming</button>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow">03 // Portfolio Engineering</span>
+          <h2 class="section-title">Featured Cybersecurity Projects</h2>
+          <p class="section-subtitle">Practical systems focused on security log analysis, email authentication inspection, and machine-learning phishing detection.</p>
+        </div>
+
+        <div class="projects-stack">
+          <div id="flagshipProjectHost"></div>
+          <div class="secondary-projects-grid" id="secondaryProjectsHost"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications & Training Section -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow">04 // Credentials &amp; Learning</span>
+          <h2 class="section-title">Certifications &amp; Training</h2>
+          <p class="section-subtitle">Structured training programs, verified credentials, and active certification preparation tracks.</p>
+        </div>
+
+        <div class="cert-grid" id="certificationsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow">05 // Practical Experience</span>
+          <h2 class="section-title">Training &amp; Internship Experience</h2>
+          <p class="section-subtitle">Hands-on SOC lab training, software development internship exposure, and editable entry slots for upcoming security roles.</p>
+        </div>
+
+        <div class="experience-timeline" id="experienceTimeline"></div>
+      </div>
+    </section>
+
+    <!-- Practical Learning / Labs Section -->
+    <section class="section" id="labs">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow">06 // Continuous Practice</span>
+          <h2 class="section-title">Practical Learning &amp; Security Labs</h2>
+          <p class="section-subtitle">Consistent hands-on work across log triage, SIEM searching, packet inspection, Linux CLI operations, and web security fundamentals.</p>
+        </div>
+
+        <div class="labs-grid" id="labsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow">07 // Connect</span>
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">Open to SOC Analyst L1 opportunities, cybersecurity internships, and technical conversations.</p>
+        </div>
+
+        <div class="contact-grid">
+          <aside class="glass-card contact-info-card" data-reveal>
+            <div class="card-label">Direct Channels</div>
+            <h3 style="font-size:1.3rem;margin-bottom:0.65rem;">Let&rsquo;s Discuss SOC &amp; Security Roles</h3>
+            <p style="color:var(--text-secondary);margin:0;">
+              Use the contact form or reach out through LinkedIn and GitHub. Private details are omitted intentionally for public hosting safety.
+            </p>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <div class="contact-item-main">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                  <div>
+                    <span class="contact-item-label">Email Placeholder</span>
+                    <span class="contact-item-value" id="contactEmailValue">contact.aatishkrishna@example.com</span>
+                  </div>
+                </div>
+                <button type="button" class="btn btn-ghost btn-sm" id="copyEmailBtn">Copy</button>
+              </div>
+
+              <a class="contact-item" href="https://www.linkedin.com/in/aatish-krishna-965b53323" target="_blank" rel="noopener noreferrer" data-linkedin-link>
+                <div class="contact-item-main">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                    <rect x="2" y="9" width="4" height="12"></rect>
+                    <circle cx="4" cy="4" r="2"></circle>
+                  </svg>
+                  <div>
+                    <span class="contact-item-label">LinkedIn</span>
+                    <span class="contact-item-value">linkedin.com/in/aatish-krishna-965b53323</span>
+                  </div>
+                </div>
+                <span style="font-size:0.8rem;color:var(--accent-blue);">Open &rarr;</span>
+              </a>
+
+              <a class="contact-item" href="https://github.com/aatishkrishna" target="_blank" rel="noopener noreferrer" data-github-link>
+                <div class="contact-item-main">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                  </svg>
+                  <div>
+                    <span class="contact-item-label">GitHub</span>
+                    <span class="contact-item-value">github.com/aatishkrishna</span>
+                  </div>
+                </div>
+                <span style="font-size:0.8rem;color:var(--accent-blue);">Open &rarr;</span>
+              </a>
+            </div>
+          </aside>
+
+          <div class="glass-card contact-form-card" data-reveal>
+            <div class="card-label">Send a Message</div>
+            <form id="contactForm" novalidate>
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="contactName">Name</label>
+                  <input id="contactName" name="name" type="text" placeholder="Recruiter / Hiring Manager Name" required autocomplete="name">
+                </div>
+                <div class="form-field">
+                  <label for="contactEmail">Email</label>
+                  <input id="contactEmail" name="email" type="email" placeholder="name@company.com" required autocomplete="email">
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="contactSubject">Subject</label>
+                <input id="contactSubject" name="subject" type="text" placeholder="SOC Analyst L1 Opportunity / Interview" required>
+              </div>
+
+              <div class="form-field">
+                <label for="contactMessage">Message</label>
+                <textarea id="contactMessage" name="message" rows="5" placeholder="Share role details, interview availability, or feedback..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary">Send Message</button>
+              <div id="contactFeedback" class="form-feedback" role="status" aria-live="polite"></div>
+              <p class="form-note">Static GitHub Pages compatible: validates locally, copies formatted inquiry, or submits directly if a Formspree endpoint is set in <code>portfolio-data.js</code>.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="footerYear">2026</span> Aatish Krishna V. &bull; Cybersecurity Analyst &amp; SOC Analyst L1 Portfolio</span>
+      <span>Hosted cleanly as a static site for GitHub Pages</span>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="backToTopBtn" aria-label="Back to top">
+    <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Screenshot & Certificate Lightbox Modal -->
+  <div class="lightbox-modal" id="lightboxModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox-dialog">
+      <div class="lightbox-header">
+        <span class="lightbox-title" id="lightboxTitle">Screenshot Preview</span>
+        <button type="button" class="btn btn-ghost btn-sm" id="lightboxCloseBtn" aria-label="Close modal">Close (Esc)</button>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightboxImage" src="./assets/images/projects/soc-dashboard.png" alt="Project screenshot enlarged preview">
+      </div>
+      <div class="lightbox-footer">
+        <span id="lightboxCaption"></span>
+        <div style="display:flex;align-items:center;gap:0.5rem;">
+          <span id="lightboxCounter" style="font-family:var(--font-mono);font-size:0.78rem;"></span>
+          <button type="button" class="btn btn-secondary btn-sm" id="lightboxPrevBtn">Prev</button>
+          <button type="button" class="btn btn-secondary btn-sm" id="lightboxNextBtn">Next</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Notification Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
