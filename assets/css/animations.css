@@ -298,7 +298,9 @@
   .status-dot,
   .pipeline-flow-line,
   .cyber-scanline,
-  .typewriter-cursor {
+  .typewriter-cursor,
+  .hero-avatar-frame::before,
+  .hero-avatar-glow {
     animation: none;
   }
   .js-ready [data-reveal] {
@@ -306,6 +308,7 @@
     transform: none;
     transition: none;
   }
+  .hero-avatar-frame:hover,
   .project-card:hover,
   .skill-card:hover,
   .cert-card:hover,

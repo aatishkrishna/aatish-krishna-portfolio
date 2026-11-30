@@ -21,8 +21,9 @@ window.PORTFOLIO_DATA = {
       "I am a Cyber Forensics graduate with a strong interest in Security Operations, Threat Detection, Security Monitoring, Log Analysis, and Incident Response. I am continuously improving my practical cybersecurity skills through hands-on labs, technical projects, and industry-oriented training.",
     careerObjective:
       "Seeking an entry-level SOC Analyst L1 or Cybersecurity Analyst opportunity where I can apply my technical knowledge, analytical thinking, troubleshooting abilities, and passion for cybersecurity.",
-    resumeUrl: "./assets/resume/Aatish_Krishna_V_SOC_Analyst_Resume.pdf",
-    resumeFileName: "Aatish_Krishna_V_SOC_Analyst_Resume.pdf",
+    avatarUrl: "./assets/images/profile.jpg",
+    resumeUrl: "assets/documents/Aatish_Krishna_Resume.pdf",
+    resumeFileName: "Aatish_Krishna_Resume.pdf",
     socials: {
       github: "https://github.com/aatishkrishna",
       linkedin: "https://www.linkedin.com/in/aatish-krishna-965b53323",
