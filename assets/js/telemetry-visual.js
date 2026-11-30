@@ -49,7 +49,7 @@
     if (!rowsContainer || !stagePills.length) return;
 
     let activeIndex = 0;
-    let isPaused = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let isPaused = false;
     let timerId = null;
 
     function renderRows() {

@@ -10,7 +10,7 @@ window.PORTFOLIO_DATA = {
   profile: {
     initials: "AK",
     name: "Aatish Krishna V.",
-    displayNameUpper: "AATISH KRISHNA V.",
+    displayNameUpper: "Aatish Krishna . V",
     roleHeadline: "Cybersecurity Analyst | SOC Analyst L1 | Cyber Forensics Graduate",
     heroSubtitle: "Cybersecurity Analyst | SOC Analyst L1",
     tagline: "Turning Security Logs Into Actionable Intelligence.",

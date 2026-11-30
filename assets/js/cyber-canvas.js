@@ -24,9 +24,6 @@
     const ctx = canvas.getContext("2d", { alpha: true });
     if (!ctx) return;
 
-    // Check for reduced motion preference
-    const prefersReducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
     let width = 0;
     let height = 0;
     let dpr = 1;
@@ -63,9 +60,6 @@
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
       initEntities();
-      if (prefersReducedMotion) {
-        renderStatic();
-      }
     }
 
     function initEntities() {
@@ -438,7 +432,7 @@
           animationFrameId = null;
         }
       } else {
-        if (!prefersReducedMotion && !animationFrameId) {
+        if (!animationFrameId) {
           lastTime = performance.now();
           animationFrameId = requestAnimationFrame(loop);
         }
@@ -453,10 +447,8 @@
 
     resize();
 
-    if (!prefersReducedMotion) {
-      lastTime = performance.now();
-      animationFrameId = requestAnimationFrame(loop);
-    }
+    lastTime = performance.now();
+    animationFrameId = requestAnimationFrame(loop);
   }
 
   // Initialize once DOM is parsed

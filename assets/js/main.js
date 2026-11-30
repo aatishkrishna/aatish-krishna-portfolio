@@ -194,7 +194,7 @@
           }
         });
       },
-      { threshold: 0.08, rootMargin: "0px 0px -28px 0px" }
+      { threshold: 0.05, rootMargin: "0px 0px -20px 0px" }
     );
 
     revealTargets.forEach((el) => observer.observe(el));
@@ -327,12 +327,6 @@
       "SOC Analyst L1",
       "Cyber Forensics Graduate"
     ];
-
-    const prefersReducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (prefersReducedMotion) {
-      roleEl.textContent = titles.join(" | ");
-      return;
-    }
 
     roleEl.textContent = "";
     const textSpan = document.createElement("span");

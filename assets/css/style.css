@@ -660,11 +660,12 @@ h1, h2, h3, h4 {
 }
 
 .hero-name {
-  font-size: clamp(2.3rem, 4.6vw, 3.65rem);
+  font-size: clamp(1.45rem, 2.55vw, 2.4rem);
   font-weight: 700;
   letter-spacing: -0.025em;
   color: var(--text-primary);
   margin-bottom: 0.5rem;
+  white-space: nowrap;
 }
 
 .hero-role {
@@ -1850,6 +1851,10 @@ h1, h2, h3, h4 {
     grid-template-columns: 1fr;
   }
 
+  .hero-name {
+    font-size: clamp(1.5rem, 4.8vw, 2.55rem);
+  }
+
   .skills-grid,
   .cert-grid,
   .labs-grid {
@@ -1907,6 +1912,10 @@ h1, h2, h3, h4 {
     flex-direction: column;
     align-items: flex-start;
     gap: 1.25rem;
+  }
+
+  .hero-name {
+    font-size: clamp(1.35rem, 6vw, 2.15rem);
   }
 
   .hero-avatar-frame {
