@@ -1630,6 +1630,10 @@ h1, h2, h3, h4 {
   word-break: break-word;
 }
 
+a.contact-item-value:hover {
+  color: var(--accent-primary);
+}
+
 .form-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

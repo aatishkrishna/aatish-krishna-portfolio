@@ -231,6 +231,9 @@
 
     if (emailDisplay) {
       emailDisplay.textContent = data.profile.socials.emailPlaceholder;
+      if (emailDisplay.tagName === "A") {
+        emailDisplay.setAttribute("href", "mailto:" + data.profile.socials.emailPlaceholder);
+      }
     }
 
     if (copyEmailBtn) {
@@ -238,7 +241,7 @@
         const value = data.profile.socials.emailPlaceholder;
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(value).then(
-            () => showToast("Contact placeholder copied to clipboard."),
+            () => showToast("Email copied to clipboard."),
             () => showToast("Email: " + value)
           );
         } else {

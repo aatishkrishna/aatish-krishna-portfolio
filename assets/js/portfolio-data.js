@@ -28,7 +28,7 @@ window.PORTFOLIO_DATA = {
       github: "https://github.com/aatishkrishna",
       linkedin: "https://www.linkedin.com/in/aatish-krishna-965b53323",
       // Replace with your public recruiter-facing contact email before publishing:
-      emailPlaceholder: "contact.aatishkrishna@example.com",
+      emailPlaceholder: "aatishkrishna.v@gmail.com",
       // Optional: paste your Formspree endpoint URL (e.g., "https://formspree.io/f/xxxxxxx")
       formspreeEndpoint: ""
     }
